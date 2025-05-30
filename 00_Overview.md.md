@@ -1,6 +1,8 @@
 # Medallion Architecture Overview
 
 The Medallion Architecture is a layered data architecture that organizes data into three zones: Bronze, Silver, and Gold. This approach facilitates efficient data processing and analytics.:contentReference[oaicite:4]{index=4}
+![Alt text](https://github.com/saul-cordova/test-wiki/blob/main/test/medallion_architecture.png))
+
 
 ## 🟤 Bronze Layer (Raw Data)
 :contentReference[oaicite:6]{index=6}:contentReference[oaicite:8]{index=8}
