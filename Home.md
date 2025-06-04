@@ -1,4 +1,4 @@
-# 🏠 Welcome to the Data Engineering Wiki
+# 🏠 Welcome to the Data Engineering Wiki ✅
 
 Welcome to our team's Data Engineering Wiki! This space serves as the central hub for all documentation related to our data engineering practices, architecture, and workflows.
 
